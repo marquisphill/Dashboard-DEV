@@ -33,6 +33,8 @@ Only on this DEV copy. The last card on the dashboard opens `gta6/`, a page of i
 
 **To update the numbers:** edit `stats.csv`. The `phill_` columns are Phill and the `player2_` columns are Estefania. Leave a cell empty where the game shows no figure, and write times as `h:mm:ss`. The race, the banner and every chart follow.
 
+**After changing `app.js`, `dash.js` or `theme.css`:** raise the `?v=` number next to its name in `gta6/index.html`, so browsers fetch the new file instead of the one they saved. `stats.csv` doesn't need this.
+
 Both players' numbers were read from videos of their in-game stats screens on 2026-12-31.
 
 ## What changed for Paño on this copy

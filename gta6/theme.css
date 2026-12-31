@@ -181,7 +181,7 @@ body { margin: 0; background: #1a0733; }
 }
 @media (max-width: 640px) {
   .g6-tow { top: 146px; right: 22px; }
-  .g6-moon { width: 64px; height: 64px; right: 9%; top: 168px; }
+  .g6-moon { width: 64px; height: 64px; right: 9%; top: 190px; }
   .g6-sand { height: 64px; }
 }
 .dash-skeleton { opacity: .35; }
