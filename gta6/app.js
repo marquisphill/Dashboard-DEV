@@ -181,7 +181,7 @@ dash.draw('tow', (n) => {
   const g = dash.data('tape');
   const r = g.status === 'ok' && g.data ? g.data.find((d) => d.key === 'story_completion') : null;
   const h = g.status === 'ok' && g.data ? g.data.find((d) => d.key === 'hours') : null;
-  n.textContent = !r || !h ? '' : !(h.player2 > 0) ? 'Paging Player 2' : r.phill === r.player2 ? 'Dead heat' : (r.phill > r.player2 ? 'Phill' : 'Player 2') + ' leads';
+  n.textContent = !r || !h ? '' : !(h.player2 > 0) ? 'Paging Estefania' : r.phill === r.player2 ? 'Dead heat' : (r.phill > r.player2 ? 'Phill' : 'Estefania') + ' leads';
   n.style.visibility = n.textContent ? '' : 'hidden';
 });
 
@@ -229,7 +229,7 @@ function tips(n, items) {
   }
 }
 
-const PLAYERS = [['phill', 'Phill', 'g6-p'], ['player2', 'Player 2', 'g6-e']];
+const PLAYERS = [['phill', 'Phill', 'g6-p'], ['player2', 'Estefania', 'g6-e']];
 
 // Paired bars. own = each row scaled to itself. before and after are the scene's art: a fixed size on every bar, outside its measured length.
 function bars(n, rows, o) {

@@ -31,7 +31,7 @@ Only on this DEV copy. The last card on the dashboard opens `gta6/`, a page of i
 | `app.js` | The rates and totals worked out from the file, and the charts |
 | `dash.js` | Loads the file and redraws the page |
 
-**To update the numbers:** edit `stats.csv`. The `phill_` and `player2_` columns are the two players. Leave a cell empty where the game shows no figure, and write times as `h:mm:ss`. The race, the banner and every chart follow.
+**To update the numbers:** edit `stats.csv`. The `phill_` columns are Phill and the `player2_` columns are Estefania. Leave a cell empty where the game shows no figure, and write times as `h:mm:ss`. The race, the banner and every chart follow.
 
 Both players' numbers were read from videos of their in-game stats screens on 2026-12-31.
 

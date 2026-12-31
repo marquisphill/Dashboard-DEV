@@ -27,10 +27,10 @@
     <div class="g6-tow"><span class="g6-tow-text" data-draw="tow"></span><i></i><svg viewBox="0 0 150 66" color="#fff3d6" aria-hidden="true"><use href="#g6-plane"/></svg></div>
     </div>
     <div class="g6-road">
-      <p class="g6-lede" data-g6-when="solo">Phill is <b data-draw="v" data-unit="percent" data-source="tape" data-field="phill" data-where="key=story_completion">—</b> through the story after <b data-draw="v" data-unit="trim" data-source="tape" data-field="phill" data-where="key=hours">—</b> hours. Player 2's stats aren't in yet, so they all read 0.</p>
-      <p class="g6-lede" data-g6-when="both" hidden>Phill is <b data-draw="v" data-unit="percent" data-source="tape" data-field="phill" data-where="key=story_completion">—</b> through the story after <b data-draw="v" data-unit="trim" data-source="tape" data-field="phill" data-where="key=hours">—</b> hours. Player 2 is <b data-draw="v" data-unit="percent" data-source="tape" data-field="player2" data-where="key=story_completion">—</b> through after <b data-draw="v" data-unit="trim" data-source="tape" data-field="player2" data-where="key=hours">—</b> hours.</p>
+      <p class="g6-lede" data-g6-when="solo">Phill is <b data-draw="v" data-unit="percent" data-source="tape" data-field="phill" data-where="key=story_completion">—</b> through the story after <b data-draw="v" data-unit="trim" data-source="tape" data-field="phill" data-where="key=hours">—</b> hours. Estefania's stats aren't in yet, so they all read 0.</p>
+      <p class="g6-lede" data-g6-when="both" hidden>Phill is <b data-draw="v" data-unit="percent" data-source="tape" data-field="phill" data-where="key=story_completion">—</b> through the story after <b data-draw="v" data-unit="trim" data-source="tape" data-field="phill" data-where="key=hours">—</b> hours. Estefania is <b data-draw="v" data-unit="percent" data-source="tape" data-field="player2" data-where="key=story_completion">—</b> through after <b data-draw="v" data-unit="trim" data-source="tape" data-field="player2" data-where="key=hours">—</b> hours.</p>
       <div class="g6-lane g6-p"><span>Phill</span><div class="g6-run" data-draw="run" data-player="phill"></div><span class="g6-lane-val" data-draw="v" data-unit="percent" data-source="tape" data-field="phill" data-where="key=story_completion">—</span></div>
-      <div class="g6-lane g6-e"><span>Player 2</span><div class="g6-run" data-draw="run" data-player="player2"></div><span class="g6-lane-val" data-draw="v" data-unit="percent" data-source="tape" data-field="player2" data-where="key=story_completion">—</span></div>
+      <div class="g6-lane g6-e"><span>Estefania</span><div class="g6-run" data-draw="run" data-player="player2"></div><span class="g6-lane-val" data-draw="v" data-unit="percent" data-source="tape" data-field="player2" data-where="key=story_completion">—</span></div>
       <p class="g6-road-note">Share of the main story finished</p>
     </div>
   </header>
@@ -47,7 +47,7 @@
         <div class="g6-chart dash-skeleton" data-draw="chars" data-player="phill" data-source="per_hour"></div>
       </div>
       <div class="g6-tile" id="chars-player2">
-        <h3 id="chars-player2-title">On Player 2's save</h3>
+        <h3 id="chars-player2-title">On Estefania's save</h3>
         <p class="g6-sub">Lucia downs cops at <b data-draw="v" data-unit="dec1" data-source="lucia_vs_jason" data-field="cop_ratio" data-where="player=player2">—</b> times Jason's rate. Combat takes <b data-draw="v" data-unit="percent" data-source="lucia_vs_jason" data-field="jason_combat_pct" data-where="player=player2">—</b> of his time and <b data-draw="v" data-unit="percent" data-source="lucia_vs_jason" data-field="lucia_combat_pct" data-where="player=player2">—</b> of hers.</p>
         <div class="g6-chart dash-skeleton" data-draw="chars" data-player="player2" data-source="per_hour"></div>
       </div>
@@ -60,7 +60,7 @@
       <h2 id="tape-title">Totals so far</h2>
       <div class="g6-sign">
         <table class="g6-table dash-skeleton" data-source="tape" data-row-key="key">
-          <thead><tr><th data-field="label">Stat</th><th data-field="phill">Phill</th><th data-field="player2">Player 2</th></tr></thead>
+          <thead><tr><th data-field="label">Stat</th><th data-field="phill">Phill</th><th data-field="player2">Estefania</th></tr></thead>
           <tbody data-draw="tape"></tbody>
         </table>
       </div>
@@ -76,8 +76,8 @@
   <section class="g6-tile g6-dusk" id="wanted-card">
     <div class="g6-art g6-moon"></div><div class="g6-art g6-sand"></div>
     <h2 id="wanted-title">Wanted levels shaken</h2>
-    <p class="g6-sub">Phill: wanted <b data-draw="v" data-unit="count" data-source="stats" data-field="phill_total" data-where="key=times_wanted">—</b> times, arrested <b data-draw="v" data-unit="count" data-source="stats" data-field="phill_total" data-where="key=arrests">—</b>. Player 2: wanted <b data-draw="v" data-unit="count" data-source="stats" data-field="player2_total" data-where="key=times_wanted">—</b> times, arrested <b data-draw="v" data-unit="count" data-source="stats" data-field="player2_total" data-where="key=arrests">—</b>.</p>
-    <div class="g6-key"><span class="g6-p"><svg viewBox="0 0 120 84" color="#2ee6e0" aria-hidden="true"><use href="#g6-crown"/></svg>Phill, left</span><span class="g6-e"><svg viewBox="0 0 120 84" color="#ff9a3c" aria-hidden="true"><use href="#g6-crown"/></svg>Player 2, right</span></div>
+    <p class="g6-sub">Phill: wanted <b data-draw="v" data-unit="count" data-source="stats" data-field="phill_total" data-where="key=times_wanted">—</b> times, arrested <b data-draw="v" data-unit="count" data-source="stats" data-field="phill_total" data-where="key=arrests">—</b>. Estefania: wanted <b data-draw="v" data-unit="count" data-source="stats" data-field="player2_total" data-where="key=times_wanted">—</b> times, arrested <b data-draw="v" data-unit="count" data-source="stats" data-field="player2_total" data-where="key=arrests">—</b>.</p>
+    <div class="g6-key"><span class="g6-p"><svg viewBox="0 0 120 84" color="#2ee6e0" aria-hidden="true"><use href="#g6-crown"/></svg>Phill, left</span><span class="g6-e"><svg viewBox="0 0 120 84" color="#ff9a3c" aria-hidden="true"><use href="#g6-crown"/></svg>Estefania, right</span></div>
     <div class="g6-chart dash-skeleton" data-draw="stars" data-source="stats"></div>
   </section>
 
@@ -91,7 +91,7 @@
       <svg class="g6-art g6-reeds" viewBox="0 0 210 220" aria-hidden="true"><g fill="none" stroke="#1f6b5f" stroke-linecap="round"><path d="M28 0q-12 77 4 129" stroke-width="4"/><path d="M40 0q0 76 -22 127" stroke-width="8"/><path d="M52 0q-6 88 -2 147" stroke-width="4"/><path d="M64 0q-12 70 11 116" stroke-width="4"/><path d="M76 0q9 65 7 108" stroke-width="6"/><path d="M88 0q-10 82 12 136" stroke-width="8"/><path d="M100 0q-6 93 -19 155" stroke-width="8"/><path d="M112 0q-7 82 5 136" stroke-width="6"/><path d="M124 0q-14 84 -16 140" stroke-width="4"/><path d="M136 0q7 91 2 152" stroke-width="6"/><path d="M148 0q9 77 -17 128" stroke-width="6"/><path d="M160 0q-2 80 -6 134" stroke-width="4"/><path d="M172 0q-4 118 -26 197" stroke-width="6"/><path d="M184 0q-4 112 -1 186" stroke-width="4"/><path d="M196 0q8 69 -26 115" stroke-width="8"/><path d="M208 0q-6 76 -3 127" stroke-width="4"/><path d="M220 0q-2 84 11 140" stroke-width="4"/></g></svg>
       <svg class="g6-art g6-gator" viewBox="0 0 46 22" aria-hidden="true"><use href="#g6-lurk"/></svg>
       <h2 id="deaths-title">What kills you</h2>
-      <p class="g6-sub">Spent on body armor: Phill <b data-draw="v" data-unit="usd" data-source="stats" data-field="phill_total" data-where="key=spent_armor">—</b>, Player 2 <b data-draw="v" data-unit="usd" data-source="stats" data-field="player2_total" data-where="key=spent_armor">—</b>.</p>
+      <p class="g6-sub">Spent on body armor: Phill <b data-draw="v" data-unit="usd" data-source="stats" data-field="phill_total" data-where="key=spent_armor">—</b>, Estefania <b data-draw="v" data-unit="usd" data-source="stats" data-field="player2_total" data-where="key=spent_armor">—</b>.</p>
       <div class="g6-chart dash-skeleton" data-draw="deaths" data-source="deaths"></div>
     </section>
   </div>
@@ -114,7 +114,7 @@
     <p class="g6-sub">A dash means the game doesn't show that figure on the screens filmed.</p>
     <div class="g6-scroll">
       <table class="g6-table g6-full" data-source="stats" data-row-key="key">
-        <thead><tr><th data-field="stat">Stat</th><th data-field="phill_jason">Phill: Jason</th><th data-field="phill_lucia">Phill: Lucia</th><th data-field="phill_total">Phill: total</th><th data-field="player2_jason">Player 2: Jason</th><th data-field="player2_lucia">Player 2: Lucia</th><th data-field="player2_total">Player 2: total</th></tr></thead>
+        <thead><tr><th data-field="stat">Stat</th><th data-field="phill_jason">Phill: Jason</th><th data-field="phill_lucia">Phill: Lucia</th><th data-field="phill_total">Phill: total</th><th data-field="player2_jason">Estefania: Jason</th><th data-field="player2_lucia">Estefania: Lucia</th><th data-field="player2_total">Estefania: total</th></tr></thead>
         <tbody data-draw="full"></tbody>
       </table>
     </div>
