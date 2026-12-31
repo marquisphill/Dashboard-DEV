@@ -184,7 +184,4 @@ body { margin: 0; background: #1a0733; }
   .g6-moon { width: 64px; height: 64px; right: 9%; top: 168px; }
   .g6-sand { height: 64px; }
 }
-.g6-back { position: absolute; z-index: 2; top: max(12px, env(safe-area-inset-top)); right: clamp(12px, 4vw, 56px); min-height: 44px; display: inline-flex; align-items: center; color: #fff; font-weight: 700; font-size: 18px; text-decoration: none; }
-.g6-back:hover { text-decoration: underline; }
-.g6-back:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
 .dash-skeleton { opacity: .35; }
