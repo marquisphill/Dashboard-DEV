@@ -17,7 +17,23 @@ A DEV copy of Phill's personal dashboard, used to build the shared Paño (see [P
 
 Because of that, open the page through a server that also serves the Pano repo at `/Pano/`. GitHub Pages does. On a computer, use `tests/serve.py` from the Pano repo.
 
-Everything else is identical. It still reads the labs list from the staging portfolio, as the real dashboard does.
+Everything else is identical, apart from the GTA 6 card below. It still reads the labs list from the staging portfolio, as the real dashboard does.
+
+## GTA 6 stats (`gta6/`)
+
+Only on this DEV copy. The last card on the dashboard opens `gta6/`, a page of its own that compares two playthroughs. It needs no build step, loads nothing from other sites and saves nothing in the browser.
+
+| File | What it holds |
+|---|---|
+| `stats.csv` | Every number on the page. One row per stat, with Jason, Lucia and total columns for each player |
+| `index.html` | The words and the artwork (original SVG) |
+| `theme.css`, `fonts/` | The look, and the open-license fonts with their licenses |
+| `app.js` | The rates and totals worked out from the file, and the charts |
+| `dash.js` | Loads the file and redraws the page |
+
+**To add Player 2:** fill in the `player2_` columns in `stats.csv`. They are 0 for now. Leave a cell empty where Phill's is empty, and write times as `h:mm:ss`. The race, the banner and every chart follow.
+
+Phill's numbers were read from a video of his in-game stats screens on 2026-12-31.
 
 ## What changed for Paño on this copy
 

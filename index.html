@@ -138,6 +138,13 @@ html,body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);
 .icon-btn:active{background:var(--line)}
 .icon-btn.spin svg{animation:spin .8s linear infinite}
 
+/* ---------- GTA 6 card: opens the page in gta6/ ---------- */
+.g6-link{display:grid;gap:12px;color:inherit;text-decoration:none;border-radius:14px;-webkit-tap-highlight-color:transparent}
+.g6-link svg{display:block;width:100%;height:clamp(110px,24vw,170px);border-radius:14px}
+.g6-link span{font-size:15px;font-weight:600}
+.g6-link:hover span{text-decoration:underline}
+.g6-link:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+
 /* ---------- Launch card ---------- */
 .lp-field{display:grid;gap:6px}
 .lp-field label{font-size:13px;font-weight:600}
@@ -384,6 +391,22 @@ body{background:none}
       <iframe id="pvIframe" title="Staging site preview" loading="lazy" referrerpolicy="no-referrer"></iframe>
     </div>
     <p class="pv-url" id="pvUrl"></p>
+  </section>
+
+  <section class="card" id="gta6">
+    <div class="card-head"><h2>GTA 6 stats</h2></div>
+    <p class="card-sub">Phill vs. Player 2: the story race, money, wanted levels and what keeps killing them.</p>
+    <a class="g6-link" href="gta6/">
+      <svg viewBox="0 0 600 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs><linearGradient id="g6sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1463"/><stop offset=".45" stop-color="#b02f7d"/><stop offset="1" stop-color="#ff9a52"/></linearGradient></defs>
+        <path d="M0 0h600v130H0z" fill="url(#g6sky)"/><circle cx="330" cy="104" r="58" fill="#ffd879"/>
+        <path d="M0 130V78h44v-16h34v68h18V88h52v42h26V52h16V40h20v12h16v78h30v-26h46v26h92v-34h50v34h20V62h18V46h22v16h18v68h22V90h54v40z" fill="#5a1c6b"/>
+        <path d="M184 46v44M192 44v52M200 46v44" stroke="#2ee6e0" stroke-width="2"/><path d="M92 98h60M92 110h60M518 100h62M518 112h62" stroke="#ff8ec0" stroke-width="2"/>
+        <path d="M0 130h600v40H0z" fill="#2b2540"/><path d="M0 128h600v5H0z" fill="#f5c98d"/><path d="M0 152h600" stroke="#fff" stroke-opacity=".45" stroke-width="2" stroke-dasharray="16 12"/>
+        <path d="M206 149h70" stroke="#2ee6e0" stroke-width="4" stroke-linecap="round"/><path d="M272 150v-8q1-3 4-3l24-1 5-6q1-2 4-2h9q3 0 5 2l6 6 16 1q5 1 5 5v6z" fill="#2ee6e0"/><path d="m303 138 4-5h11q2 0 3 1l5 4z" fill="#150a22"/><circle cx="288" cy="150" r="5.5" fill="#150a22"/><circle cx="334" cy="150" r="5.5" fill="#150a22"/><circle cx="288" cy="150" r="2.5" fill="#fff"/><circle cx="334" cy="150" r="2.5" fill="#fff"/>
+      </svg>
+      <span>Open the GTA 6 page</span>
+    </a>
   </section>
 
 </main>
