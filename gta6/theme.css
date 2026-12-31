@@ -163,7 +163,7 @@ body { margin: 0; background: #1a0733; }
 .g6-shore { position: relative; height: clamp(170px, 20vw, 260px); background: linear-gradient(#ff8d6b, #f4567a); overflow: hidden; }
 .g6-shore svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 
-.g6-tip { position: absolute; z-index: 9; pointer-events: none; max-width: 260px; padding: 8px 12px; background: var(--cream); color: var(--ink); font-size: 17px; line-height: 1.3; font-weight: 700; border: 3px solid #240a3d; border-radius: 6px; }
+.g6-tip { position: absolute; z-index: 9; pointer-events: none; width: max-content; max-width: min(260px, 100%); padding: 8px 12px; background: var(--cream); color: var(--ink); font-size: 17px; line-height: 1.3; font-weight: 700; border: 3px solid #240a3d; border-radius: 6px; }
 .g6-fail { font-weight: 700; }
 @media (prefers-reduced-motion: no-preference) {
   .g6-tow { animation: g6-fly 9s ease-in-out infinite alternate; }

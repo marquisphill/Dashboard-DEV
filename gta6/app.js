@@ -216,10 +216,17 @@ function tips(n, items) {
     tip.replaceChildren(...lines.map((t) => el('div', '', t)));
     tip.hidden = false;
     const box = n.getBoundingClientRect(), b = node.getBoundingClientRect();
-    const x = b.left - box.left + b.width / 2 - tip.offsetWidth / 2;
-    tip.style.left = Math.max(0, Math.min(box.width - tip.offsetWidth, x)) + 'px';
-    const above = b.top - box.top - tip.offsetHeight - 6;
-    tip.style.top = (above >= 0 ? above : b.bottom - box.top + 6) + 'px';
+    const w = tip.offsetWidth, left = b.left - box.left, right = b.right - box.left, top = b.top - box.top;
+    const above = top - tip.offsetHeight - 6;
+    let x = left + b.width / 2 - w / 2, y = above;
+    // No room above: open beside it, or below when it fills the chart's width
+    if (above < 0) {
+      if (right + 8 + w <= box.width) { x = right + 8; y = top; }
+      else if (left - 8 - w >= 0) { x = left - 8 - w; y = top; }
+      else y = b.bottom - box.top + 6;
+    }
+    tip.style.left = Math.max(0, Math.min(box.width - w, x)) + 'px';
+    tip.style.top = y + 'px';
   };
   const away = () => { tip.hidden = true; open = null; };
   for (const [node, lines] of items) {
