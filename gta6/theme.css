@@ -132,8 +132,8 @@ body { margin: 0; background: #1a0733; }
 .g6-swamp .g6-fill { position: relative; height: 15px; margin-bottom: 7px; background: linear-gradient(#0000 62%, #ffffff66 62%), var(--c); }
 .g6-swamp .g6-fill::before { content: ''; position: absolute; left: 0; right: 0; bottom: 100%; height: 6px; background: var(--c); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='6'%3E%3Cpath d='M0 6L4 0l7 6z'/%3E%3C/svg%3E") repeat-x; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='6'%3E%3Cpath d='M0 6L4 0l7 6z'/%3E%3C/svg%3E") repeat-x; }
 .g6-lurk { width: 46px; margin-bottom: 1px; }
-.g6-gator { display: none; }
-@media (min-width: 900px) { .g6-gator { display: block; right: -30px; bottom: -8px; width: 330px; color: #06211f; } }
+.g6 .g6-gator { display: none; right: -30px; bottom: -8px; width: 330px; color: #06211f; }
+@media (min-width: 900px) { .g6 .g6-gator { display: block; } }
 .g6-reeds { right: 0; top: 0; width: 210px; opacity: .55; }
 
 /* Postcards */
@@ -152,6 +152,7 @@ body { margin: 0; background: #1a0733; }
 .g6-menu summary { cursor: pointer; padding: clamp(24px, 3vw, 38px) clamp(18px, 4vw, 56px); font: 400 clamp(26px, 3.4vw, 38px)/1.1 'G6 Anton', Impact, sans-serif; }
 .g6-menu summary:focus-visible { outline: 4px solid var(--gold); outline-offset: -6px; }
 .g6-menu-plane { right: 3%; top: 8px; width: 240px; color: #5a35b3; }
+@media (max-width: 640px) { .g6 .g6-menu-plane { display: none; } }
 .g6-menu p { padding: 0 clamp(18px, 4vw, 56px) 12px; }
 .g6-scroll { overflow-x: auto; padding: 0 clamp(18px, 4vw, 56px) 40px; }
 .g6-full { min-width: 860px; }
