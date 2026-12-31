@@ -31,9 +31,9 @@ Only on this DEV copy. The last card on the dashboard opens `gta6/`, a page of i
 | `app.js` | The rates and totals worked out from the file, and the charts |
 | `dash.js` | Loads the file and redraws the page |
 
-**To add Player 2:** fill in the `player2_` columns in `stats.csv`. They are 0 for now. Leave a cell empty where Phill's is empty, and write times as `h:mm:ss`. The race, the banner and every chart follow.
+**To update the numbers:** edit `stats.csv`. The `phill_` and `player2_` columns are the two players. Leave a cell empty where the game shows no figure, and write times as `h:mm:ss`. The race, the banner and every chart follow.
 
-Phill's numbers were read from a video of his in-game stats screens on 2026-12-31.
+Both players' numbers were read from videos of their in-game stats screens on 2026-12-31.
 
 ## What changed for Paño on this copy
 

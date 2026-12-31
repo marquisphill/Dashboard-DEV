@@ -108,6 +108,7 @@ dash.calc('income', {
       ['jewelry', 'Fenced jewelry', ['jewelry_fenced']], ['bills', 'Fenced marked bills', ['marked_bills_fenced']],
       ['robbery', 'Robbery take', ['robbery_take']], ['narcotics', 'Fenced narcotics', ['narcotics_fenced']],
       ['interest', 'Family Savings interest', ['savings_interest']],
+      ['collectibles', 'Collectibles sold', ['collectibles_sold']],
       ['found', 'Found, looted or mugged', ['found_in_world', 'looting', 'muggings']],
     ];
     const rows = groups.map(([key, label, keys]) => ({key, label,
@@ -351,7 +352,7 @@ dash.draw('stars', (n) => {
 
 // Favorites as postcards
 const CARDS = {
-  fav_radio: ['radio', '#ff9a3c'], fav_weapon: ['target', '#0b7f8c'], fav_vehicle: ['ute', '#f4567a', '#2ee6e0'], fav_watercraft: ['speedboat', '#0a93a8', '#ffd84d'],
+  fav_radio: ['radio', '#ff9a3c'], fav_weapon: ['target', '#0b7f8c'], fav_land: ['ute', '#f4567a', '#2ee6e0'], fav_watercraft: ['speedboat', '#0a93a8', '#ffd84d'],
   fav_aircraft: ['plane', '#6a43c8', '#fff3d6'], fav_exercise: ['barbell', '#f4567a'], fav_food: ['bar', '#0b7f8c'], fav_drink: ['shake', '#6a43c8'], fav_alcohol: ['colada', '#0a93a8'], fav_gun_shop: ['shop', '#ff9a3c'],
 };
 dash.draw('favorites', (n) => {
